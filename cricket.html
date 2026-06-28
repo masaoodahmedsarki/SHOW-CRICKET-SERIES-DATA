@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Series</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+        }
+
+        /* Header */
+
+        .header{
+            background:linear-gradient(135deg,#0f9d58,#0b6e4f);
+            color:white;
+            text-align:center;
+            padding:30px;
+        }
+
+        .header h1{
+            font-size:40px;
+        }
+
+        .header p{
+            margin-top:10px;
+            font-size:18px;
+        }
+
+        /* Buttons */
+
+        #btns{
+            text-align:center;
+            margin:30px;
+        }
+
+        #btns button{
+            padding:12px 25px;
+            margin:8px;
+            border:none;
+            border-radius:30px;
+            background:#0f9d58;
+            color:white;
+            cursor:pointer;
+            font-size:16px;
+            transition:.3s;
+        }
+
+        #btns button:hover{
+            background:#0b6e4f;
+            transform:translateY(-4px);
+        }
+
+        /* Cards */
+
+        #showData{
+            width:90%;
+            margin:auto;
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:25px;
+            padding-bottom:40px;
+        }
+
+        #showData div{
+            width:280px;
+            background:white;
+            border-radius:15px;
+            overflow:hidden;
+            box-shadow:0 5px 15px rgba(0,0,0,.2);
+            transition:.3s;
+            text-align:center;
+        }
+
+        #showData div:hover{
+            transform:translateY(-8px);
+        }
+
+        #showData img{
+            width:100%;
+            height:220px;
+            object-fit:cover;
+        }
+
+        #showData h3{
+            margin-top:15px;
+            color:#222;
+        }
+
+        #showData h4{
+            margin:10px 0;
+            color:#0f9d58;
+        }
+
+        #showData h5{
+            margin-bottom:20px;
+            color:#555;
+            font-weight:normal;
+        }
+
+        @media(max-width:768px){
+
+            #showData{
+                width:95%;
+            }
+
+            #showData div{
+                width:100%;
+                max-width:320px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>🏏 Cricket Series</h1>
+        <p>PSL • IPL • BPL • CPL</p>
+    </div>
+
+    <!-- Category Buttons -->
+    <div id="btns"></div>
+
+    <!-- Cards -->
+    <div id="showData"></div>
+
+    <script src="cricket.js"></script>
+
+</body>
+</html>
